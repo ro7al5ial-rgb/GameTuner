@@ -1,0 +1,10 @@
+bin/
+obj/
+reports/
+.vs/
+*.user
+publish/
+*.log
+.claude/settings.local.json
+publish-small/
+TestResults/

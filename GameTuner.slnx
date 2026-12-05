@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GameTuner.App/GameTuner.App.csproj" />
+    <Project Path="src/GameTuner.Cli/GameTuner.Cli.csproj" />
+    <Project Path="src/GameTuner.Core/GameTuner.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GameTuner.Core.Tests/GameTuner.Core.Tests.csproj" />
+  </Folder>
+</Solution>

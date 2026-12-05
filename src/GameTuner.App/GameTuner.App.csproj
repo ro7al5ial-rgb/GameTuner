@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>GameTunerApp</AssemblyName>
+    <RootNamespace>GameTuner.App</RootNamespace>
+    <!-- icon for the exe, the taskbar and Alt+Tab -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <!-- the app has its own Arabic/English text; skip the ~18 MB of framework translations (pl, ru, ja...) it never shows -->
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GameTuner.Core\GameTuner.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+  </ItemGroup>
+
+</Project>

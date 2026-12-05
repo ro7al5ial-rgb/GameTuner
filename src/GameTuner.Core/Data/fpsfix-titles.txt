@@ -1,0 +1,95 @@
+# Single-player games with a built-in frame cap. Rebuild the bundled list with:
+#   GameTuner.exe fpsfix-bundle GameTuner.Core/Data/fpsfix-titles.txt --out GameTuner.Core/Data/fpsfixes.json
+# No online / anti-cheat games here.
+Dark Souls: Prepare to Die Edition
+Dark Souls Remastered
+Dark Souls II
+Dark Souls II: Scholar of the First Sin
+Dark Souls III
+Sekiro: Shadows Die Twice
+NieR: Automata
+NieR Replicant ver.1.22474487139...
+Grand Theft Auto III
+Grand Theft Auto: Vice City
+Grand Theft Auto: San Andreas
+Grand Theft Auto IV
+L.A. Noire
+Bully: Scholarship Edition
+The Elder Scrolls III: Morrowind
+The Elder Scrolls IV: Oblivion
+The Elder Scrolls V: Skyrim
+The Elder Scrolls V: Skyrim Special Edition
+Fallout 3
+Fallout: New Vegas
+Fallout 4
+Need for Speed: Rivals
+Need for Speed (2015)
+Need for Speed: Most Wanted (2012)
+Need for Speed: Hot Pursuit
+Need for Speed: The Run
+Metal Gear Solid V: Ground Zeroes
+Metal Gear Solid V: The Phantom Pain
+Metal Gear Rising: Revengeance
+Resident Evil 4 (2005)
+Resident Evil 5
+Resident Evil Revelations
+Resident Evil 0
+Resident Evil (2015)
+Devil May Cry 4
+Dead Space
+The Evil Within
+The Evil Within 2
+Batman: Arkham Asylum
+Batman: Arkham City
+Batman: Arkham Knight
+Mirror's Edge
+Tales of Zestiria
+Tales of Berseria
+Tales of Vesperia: Definitive Edition
+Ys VIII: Lacrimosa of Dana
+Final Fantasy XIII
+Final Fantasy X/X-2 HD Remaster
+Final Fantasy IX
+Final Fantasy VII
+Kingdom Hearts HD 1.5 + 2.5 ReMIX
+Dragon Ball Xenoverse 2
+Naruto Shippuden: Ultimate Ninja Storm 4
+Crash Bandicoot N. Sane Trilogy
+Spyro Reignited Trilogy
+Ni no Kuni: Wrath of the White Witch Remastered
+Yakuza 0
+Yakuza Kiwami
+Darksiders
+Darksiders II
+Castlevania: Lords of Shadow
+Prince of Persia: The Sands of Time
+Assassin's Creed
+Assassin's Creed IV: Black Flag
+Assassin's Creed Unity
+Watch Dogs
+Mafia II
+Sleeping Dogs
+Max Payne 2: The Fall of Max Payne
+Psychonauts
+Bioshock
+Mass Effect
+Dragon Age: Origins
+The Witcher
+Okami HD
+Shadow of the Colossus
+Valkyria Chronicles
+Dead Rising
+Lost Planet: Extreme Condition
+Ace Combat 7: Skies Unknown
+Code Vein
+Nioh: Complete Edition
+Scarlet Nexus
+Lords of the Fallen (2014)
+The Surge
+Hellblade: Senua's Sacrifice
+Star Wars Jedi: Fallen Order
+Need for Speed: Undercover
+Need for Speed: Most Wanted (2005)
+Burnout Paradise: The Ultimate Box
+Sonic Generations
+Sonic Adventure 2
